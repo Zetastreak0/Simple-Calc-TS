@@ -8,4 +8,5 @@ Does not work with parenthesis yet either, maybe in the next update
 
 Modes:
   MDAS - Multiplication and Division -> Addition and Subtraction
+  
   Straight - Left to right
